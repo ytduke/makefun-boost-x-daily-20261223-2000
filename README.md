@@ -1,6 +1,10 @@
 # Boost make.fun's newest posts on X — 2026-12-23
 
-Entry for the Make.Fun bounty `boost-x-daily-20261223-2000`.
+[![make.fun · boost-x-daily-20261223-2000](https://make.fun/badge/boost-x-daily-20261223-2000.svg)](https://make.fun/bounty/boost-x-daily-20261223-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261223-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261223-2000/ytduke/makefun-boost-x-daily-20261223-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261223-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261223-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261223-2000/ytduke/makefun-boost-x-daily-20261223-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261223-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261223-2000)
+
+Entry for the Make.Fun bounty [`boost-x-daily-20261223-2000`](https://make.fun/bounty/boost-x-daily-20261223-2000).
 
 The entry is four quote posts on X from @Audrey2ug, each quoting a
 different recent post by @makefunai, each carrying make.fun / @makefunai
